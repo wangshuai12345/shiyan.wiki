@@ -98,13 +98,13 @@ Dictionary的定义如下：
 
 public abstract class Dictionary<K,V> {}
 
-* abstract Enumeration<V>     elements()
-* abstract V                  get(Object key)
-* abstract boolean            isEmpty()
-* abstract Enumeration<K>     keys()
-* abstract V                  put(K key, V value)
-* abstract V                  remove(Object key)
-* abstract int                size()
+*     abstract Enumeration<V>     elements()
+*     abstract V                  get(Object key)
+*     abstract boolean            isEmpty()
+*     abstract Enumeration<K>     keys()
+*     abstract V                  put(K key, V value)
+*     abstract V                  remove(Object key)
+*     abstract int                size()
 
 
 
